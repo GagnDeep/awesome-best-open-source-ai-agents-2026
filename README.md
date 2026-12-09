@@ -117,6 +117,19 @@ This list is intentionally GitHub-first. Every tool here has a public `github.co
 
 ---
 
+#### [ProPR](https://github.com/integry/propr)
+> **Description:** Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
+
+- **GitHub:** [github.com/integry/propr](https://github.com/integry/propr)
+- **Stars:** 52 ⭐ (checked 2026-12-09)
+- **Language:** TypeScript
+- **License:** Apache-2.0
+- **Last Commit:** 2026-12-09
+- **Category:** coding-agent orchestration, software engineering, automation
+- **Best for:** teams that want self-hosted GitHub issue-to-PR workflows
+
+---
+
 #### [Goose](https://github.com/block/goose)
 > **Description:** Goose is Block's open source agent for developers, implemented in Rust and published under Apache-2.0. The project is widely referenced as a practical coding assistant that can operate with tools and local context while remaining self-hostable and inspectable. It is appealing for users who want a serious open source alternative in the developer-agent space without handing core workflows to a closed hosted product. GitHub metadata shows strong community attention, and the repository is especially useful as a reference point for agent UX, terminal-centric interactions, and the systems concerns that appear once a coding assistant moves beyond simple chat.
 
