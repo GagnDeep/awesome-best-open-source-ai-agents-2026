@@ -437,6 +437,19 @@ This list is intentionally GitHub-first. Every tool here has a public `github.co
 
 ---
 
+#### [Jiva](https://github.com/KarmaloopAI/Jiva)
+> **Description:** Jiva is an MIT-licensed TypeScript autonomous agent that runs from the terminal. It plans and executes tasks, connects to MCP servers as a client, ships a built-in Skills system and a Personas plugin framework, and has native support for Sarvam-105B and gpt-oss-120b. It is the agent engine behind the Jivam AI desktop app.
+
+- **GitHub:** [github.com/KarmaloopAI/Jiva](https://github.com/KarmaloopAI/Jiva)
+- **Stars:** 35 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** Reviewed from GitHub activity on 2026-12-10 (pushed 2026-12-09)
+- **Category:** coding-agent, cli, autonomous-agent
+- **Best for:** developers who want an open source terminal agent on India's frontier models
+
+---
+
 ## Gap Notes
 - `Free AI agents` as a search cluster was weak in the supplied research snapshot, with only 3 clear GitHub hits. That is not enough for a trustworthy standalone category.
 - `MIT-only AI agents` was also thin in the supplied snapshot, with only 2 direct search hits under that exact query. This list therefore mixes MIT, Apache-2.0, AGPL-3.0, GPL-3.0, MPL-2.0, and `Other` where relevant.
