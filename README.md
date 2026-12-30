@@ -303,6 +303,19 @@ This list is intentionally GitHub-first. Every tool here has a public `github.co
 
 ---
 
+#### [Agent Swarm](https://github.com/desplega-ai/agent-swarm)
+> **Description:** Agent Swarm is an MIT-licensed, self-hosted agent platform built by Desplega Labs: a lead agent routes work from Slack, GitHub, Linear, email, or the API to workers in isolated containers, with one shared memory, durable workflows, and human approval gates. It runs 13+ coding harnesses.
+
+- **GitHub:** [github.com/desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)
+- **Stars:** 1,296 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** Reviewed from GitHub activity snapshot on 2026-12-30
+- **Category:** self-hosted, agent-orchestration, multi-agent
+- **Best for:** teams that want a self-hosted agent team that takes work from Slack, GitHub, Linear, or email
+
+---
+
 ### Specialized & Domain-Specific Agents
 
 #### [R2R](https://github.com/SciPhi-AI/R2R)
